@@ -318,11 +318,13 @@
       <p>
         Dedicated and detail-oriented <strong>Civil Site Engineer</strong> with hands-on experience in metro rail station execution, residential construction, site supervision, Bar Bending Schedules (BBS), documentation, and contractor billing. Currently contributing to the <strong>Nagpur Metro Rail Project – Phase 2</strong> with a strong focus on quality execution, accurate quantity control, and structured engineering reporting.
       </p>
-      <div class="stats-grid">
-        <div class="stat-box">
-          <strong>Metro Rail</strong>
-          <span>Current Domain</span>
-        </div>
+      <a href="https://themetrorailguy.com/metro-rail-projects-in-india/" target="_blank" rel="noopener" style="text-decoration: none; color: inherit; display: block;">
+  <div class="stat-box">
+    <strong>Metro Rail</strong>
+    <span>Current Domain</span>
+  </div>
+</a>
+
         <div class="stat-box">
           <strong>Nagpur</strong>
           <span>Project Location</span>
