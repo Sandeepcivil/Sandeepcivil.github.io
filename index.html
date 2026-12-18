@@ -871,4 +871,334 @@
         <a href="#tools" class="bento-card">
           <div>
             <div class="k-num">Live Tool</div>
-            <div class="k
+            <div class="k-num">Certified</div>
+            <div class="k-title">Software & Education</div>
+            <p>AutoCAD 2D/3D, MS Project, Primavera P6, B.Tech (Civil), and BTEUP Diploma credentials.</p>
+          </div>
+          <span class="pill-link">Check Skills →</span>
+        </a>
+      </div>
+    </section>
+    <!-- Filterable Project Gallery -->
+    <section id="projects">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">02 / Field Work</div>
+          <h2>Site Projects & Gallery</h2>
+        </div>
+        <div class="filter-bar">
+          <button class="filter-btn active" data-filter="all" type="button">All</button>
+          <button class="filter-btn" data-filter="metro" type="button">Metro Rail</button>
+          <button class="filter-btn" data-filter="slab" type="button">Slab Concreting</button>
+          <button class="filter-btn" data-filter="bbs" type="button">BBS & Excel</button>
+        </div>
+      </div>
+
+      <div class="project-grid">
+        <article class="project-card" data-category="metro" data-caption="Nagpur Metro Rail Project Phase 2 – Station Structure Execution & Supervision">
+          <div class="img-wrap">
+            <img src="metro-site.jpg" alt="Nagpur Metro Station Execution" />
+            <span class="tag-float">Metro Rail</span>
+          </div>
+          <div class="project-body">
+            <h3>Maha Metro Phase 2 – Station Works</h3>
+            <p>Day-to-day site execution, reinforcement checking, formwork inspection, and safety compliance.</p>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="metro" data-caption="Site Quality Check, DPR/DLR Tracking & Pour Coordination at Maha Metro">
+          <div class="img-wrap">
+            <img src="metro-site-2.jpg" alt="Maha Metro Coordination" />
+            <span class="tag-float">Metro Rail</span>
+          </div>
+          <div class="project-body">
+            <h3>DPR / DLR & Pour Coordination</h3>
+            <p>Structured daily progress reporting, manpower deployment logs, and pre-pour checklist sign-offs.</p>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="slab" data-caption="Full-Night Interchange Slab Concreting Supervision & Level Checking">
+          <div class="img-wrap">
+            <img src="slab-concreting.jpg" alt="Slab Concreting Work" />
+            <span class="tag-float">Slab Concreting</span>
+          </div>
+          <div class="project-body">
+            <h3>Full-Night Slab Concreting</h3>
+            <p>Pump line coordination, slump/cube awareness, vibration supervision, and continuous concrete monitoring.</p>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="bbs" data-caption="Formula-Driven MS Excel Bar Bending Schedule (BBS) & Contractor Billing">
+          <div class="img-wrap">
+            <img src="bbs-sheet.jpg" alt="BBS Excel Sheet" />
+            <span class="tag-float">BBS & Excel</span>
+          </div>
+          <div class="project-body">
+            <h3>BBS & Material Reconciliation</h3>
+            <p>Automated Excel workbooks for steel cutting length, weight checks, and billing verification.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Built-in Live Site Calculators -->
+    <section id="tools">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">03 / Interactive Engineering Utility</div>
+          <h2>Quick Site Calculators</h2>
+        </div>
+      </div>
+
+      <div class="calc-grid">
+        <!-- Steel Weight Calculator -->
+        <div class="calc-box">
+          <h3>Rebar Steel Weight (BBS)</h3>
+          <div class="formula">Formula: W = (D² / 162) × Length × Qty</div>
+          <div class="input-row">
+            <div class="field">
+              <label for="barDia">Bar Dia (mm)</label>
+              <input id="barDia" type="number" value="16" min="6" step="1" />
+            </div>
+            <div class="field">
+              <label for="barLen">Cutting Length (m)</label>
+              <input id="barLen" type="number" value="12" min="0.1" step="0.1" />
+            </div>
+          </div>
+          <div class="input-row">
+            <div class="field">
+              <label for="barQty">No. of Bars</label>
+              <input id="barQty" type="number" value="10" min="1" step="1" />
+            </div>
+            <div class="field" style="display:flex; align-items:flex-end;">
+              <button class="btn btn-primary" style="width:100%; justify-content:center;" id="calcSteelBtn" type="button">Calculate</button>
+            </div>
+          </div>
+          <div class="calc-result" id="steelResult">Weight: 189.63 kg (0.190 MT)</div>
+        </div>
+
+        <!-- Concrete Volume Calculator -->
+        <div class="calc-box">
+          <h3>Concrete Volume (Slab / Footing)</h3>
+          <div class="formula">Formula: Wet Vol = L × B × D (Dry ≈ × 1.54)</div>
+          <div class="input-row">
+            <div class="field">
+              <label for="concL">Length (m)</label>
+              <input id="concL" type="number" value="10" min="0.1" step="0.1" />
+            </div>
+            <div class="field">
+              <label for="concB">Width (m)</label>
+              <input id="concB" type="number" value="6" min="0.1" step="0.1" />
+            </div>
+          </div>
+          <div class="input-row">
+            <div class="field">
+              <label for="concD">Thickness (m)</label>
+              <input id="concD" type="number" value="0.25" min="0.01" step="0.01" />
+            </div>
+            <div class="field" style="display:flex; align-items:flex-end;">
+              <button class="btn btn-primary" style="width:100%; justify-content:center;" id="calcConcBtn" type="button">Calculate</button>
+            </div>
+          </div>
+          <div class="calc-result" id="concResult">Wet: 15.00 m³ | Dry: 23.10 m³</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Timeline -->
+    <section id="experience">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">04 / Career Journey</div>
+          <h2>Work Experience</h2>
+        </div>
+      </div>
+
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="tl-head">
+            <div class="tl-role">Site Engineer (Civil)</div>
+            <div class="tl-date">Jan 2026 – Present</div>
+          </div>
+          <div class="tl-company">BBG Infrastructure Pvt. Ltd. • Nagpur Metro Rail Project – Phase 2 (Maha-Metro)</div>
+          <ul>
+            <li>Executing elevated metro station civil works with general consultants AECOM & SYSTRA.</li>
+            <li>Preparing and verifying <strong>Bar Bending Schedules (BBS)</strong>, shuttering checks, and concrete pour quantities.</li>
+            <li>Handling full-night interchange slab concreting execution, DPR/DLR reporting, and contractor billing records.</li>
+          </ul>
+        </div>
+
+        <div class="tl-item">
+          <div class="tl-head">
+            <div class="tl-role">Junior Engineer (Civil)</div>
+            <div class="tl-date">Feb 2025 – Jan 2026</div>
+          </div>
+          <div class="tl-company">Residential Construction Project</div>
+          <ul>
+            <li>Supervised formwork/shuttering, steel reinforcement placement, and concrete pouring as per structural drawings.</li>
+            <li>Managed daily labour allocation, site safety checks, and material reconciliation logs.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills & Education -->
+    <section id="skills">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">05 / Technical Stack</div>
+          <h2>Skills, Certifications & Education</h2>
+        </div>
+      </div>
+
+      <div class="two-col">
+        <div class="panel">
+          <h3>Engineering & Software Proficiency</h3>
+          <div class="skill-bar">
+            <div class="skill-meta"><span>Site Execution & Slab Concreting</span><span>92%</span></div>
+            <div class="bar-bg"><div class="bar-fill" style="width:92%;"></div></div>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-meta"><span>MS Excel (BBS, DPR, Billing)</span><span>90%</span></div>
+            <div class="bar-bg"><div class="bar-fill" style="width:90%;"></div></div>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-meta"><span>AutoCAD 2D / 3D (Grade A+)</span><span>88%</span></div>
+            <div class="bar-bg"><div class="bar-fill" style="width:88%;"></div></div>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-meta"><span>MS Project (Grade A) / Primavera P6</span><span>80%</span></div>
+            <div class="bar-bg"><div class="bar-fill" style="width:80%;"></div></div>
+          </div>
+        </div>
+
+        <div class="panel">
+          <h3>Education & Credentials</h3>
+          <ul style="padding-left:1.2rem; font-size:0.9rem;">
+            <li style="margin-bottom:0.7rem;">
+              <strong>B.Tech in Civil Engineering (Expected 2027)</strong><br />
+              <span style="color:var(--muted);">Dr. A.P.J. Abdul Kalam Technical University (AKTU) • SIET Allahabad</span>
+            </li>
+            <li style="margin-bottom:0.7rem;">
+              <strong>Diploma in Civil Engineering (2024 – 67.22%)</strong><br />
+              <span style="color:var(--muted);">Board of Technical Education, U.P. (BTEUP)</span>
+            </li>
+            <li style="margin-bottom:0.4rem;">
+              <strong>Certifications:</strong> AutoCAD (A+, 2024) • MS Project (A, 2025) • DOAP (A, 2019) • English Typewriting (35 WPM, 88%)
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+      <div class="contact-panel">
+        <div>
+          <div class="eyebrow">06 / Let's Connect</div>
+          <h2>Contact Me</h2>
+          <p style="color:var(--muted); font-size:0.92rem; margin-top:0.25rem;">
+            Open to Metro Rail, High-Rise & Civil Infrastructure Execution roles.
+          </p>
+          <p style="margin-top:0.5rem; font-size:0.95rem;">
+            <strong>Email:</strong> <a href="mailto:Sandeepvi2004@gmail.com" style="color:var(--accent); text-decoration:none; font-weight:700;">Sandeepvi2004@gmail.com</a>
+          </p>
+        </div>
+        <div class="cta-row">
+          <button class="btn btn-primary" id="copyEmailBtn" type="button">Copy Email</button>
+          <a href="https://github.com/Sandeepcivil" target="_blank" rel="noopener" class="btn btn-secondary">GitHub Profile</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© 2026 Sandeep Kumar • Civil Site Engineer Portfolio • Built with Zero Trackers on GitHub Pages</p>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightboxClose" type="button">&times;</button>
+    <div class="lightbox-inner">
+      <img id="lightboxImg" src="" alt="Project Preview" />
+      <p id="lightboxCaption"></p>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast">Email copied: Sandeepvi2004@gmail.com</div>
+
+  <script>
+    // Dark / Light Mode Toggle
+    const themeToggle = document.getElementById("themeToggle");
+    const root = document.documentElement;
+    themeToggle.addEventListener("click", () => {
+      const next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      root.setAttribute("data-theme", next);
+      themeToggle.textContent = next === "dark" ? "Light Mode" : "Dark Mode";
+    });
+
+    // Gallery Filter
+    const filterBtns = document.querySelectorAll(".filter-btn");
+    const projectCards = document.querySelectorAll(".project-card");
+    filterBtns.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        filterBtns.forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        const filter = btn.dataset.filter;
+        projectCards.forEach((card) => {
+          const match = filter === "all" || card.dataset.category === filter;
+          card.classList.toggle("hide", !match);
+        });
+      });
+    });
+
+    // Lightbox Zoom
+    const lightbox = document.getElementById("lightbox");
+    const lightboxImg = document.getElementById("lightboxImg");
+    const lightboxCaption = document.getElementById("lightboxCaption");
+    projectCards.forEach((card) => {
+      card.addEventListener("click", () => {
+        const img = card.querySelector("img");
+        lightboxImg.src = img.src;
+        lightboxCaption.textContent = card.dataset.caption || img.alt;
+        lightbox.classList.add("open");
+      });
+    });
+    document.getElementById("lightboxClose").addEventListener("click", () => lightbox.classList.remove("open"));
+    lightbox.addEventListener("click", (e) => {
+      if (e.target === lightbox) lightbox.classList.remove("open");
+    });
+
+    // Live BBS Steel Calculator
+    document.getElementById("calcSteelBtn").addEventListener("click", () => {
+      const d = parseFloat(document.getElementById("barDia").value) || 0;
+      const l = parseFloat(document.getElementById("barLen").value) || 0;
+      const q = parseFloat(document.getElementById("barQty").value) || 0;
+      const wt = ((d * d) / 162) * l * q;
+      document.getElementById("steelResult").textContent =
+        `Weight: ${wt.toFixed(2)} kg (${(wt / 1000).toFixed(3)} MT)`;
+    });
+
+    // Live Concrete Calculator
+    document.getElementById("calcConcBtn").addEventListener("click", () => {
+      const L = parseFloat(document.getElementById("concL").value) || 0;
+      const B = parseFloat(document.getElementById("concB").value) || 0;
+      const D = parseFloat(document.getElementById("concD").value) || 0;
+      const wet = L * B * D;
+      const dry = wet * 1.54;
+      document.getElementById("concResult").textContent =
+        `Wet: ${wet.toFixed(2)} m³ | Dry: ${dry.toFixed(2)} m³`;
+    });
+
+    // Copy Email Toast
+    const toast = document.getElementById("toast");
+    document.getElementById("copyEmailBtn").addEventListener("click", () => {
+      navigator.clipboard?.writeText("Sandeepvi2004@gmail.com");
+      toast.classList.add("show");
+      setTimeout(() => toast.classList.remove("show"), 2400);
+    });
+  </script>
+</body>
+</html>
